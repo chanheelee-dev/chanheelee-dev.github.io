@@ -1,0 +1,5 @@
+{
+  "name": "chanheelee-dev.github.io",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "postCreateCommand": "bash .devcontainer/setup-codex.sh"
+}
