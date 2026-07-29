@@ -1,3 +1,10 @@
+---
+content_id: a912af39-1196-4beb-8009-76b30cf1e980
+aliases:
+  - /projects/llm_translation
+nav_section: projects
+---
+
 # 인게임 번역 프로세스 속도 향상을 위한 LLM 번역 툴 개발
 
 진행 기간: May 2023 ~ present
@@ -28,7 +35,7 @@
 
 ### 1단계: LLM 번역 툴 개발 (May 2023 ~ Nov 2023)
 
-자세한 내용은 [LLM 번역 툴 MVP 개발](./llm_translation_stg_1.md)에 적었습니다.
+자세한 내용은 [LLM 번역 툴 MVP 개발](/pages/639268dd-44d1-42d8-9e39-7df8c9ca465c/)에 적었습니다.
 
 -   MVP 기능 기획
     -   당시 LLM 성능 및 리스크를 고려, 지속적인 업데이트가 필요없는 패키지 게임을 타겟으로 선정했습니다.
@@ -57,7 +64,7 @@
 해당 단계를 LQA(Language QA)라고 부르며, 번역 작업이 마무리된 후 오탈자, 문법 오류, 문화적 오류 등을 확인합니다.  
 로컬라이제이션 팀의 요청에 따라 해당 검수 단계도 효율적으로 진행할 수 있도록 돕는 번역 QA 기능을 추가했습니다.
 
-자세한 내용은 [번역 QA 툴 개발](./llm_translation_stg_2.md)에 적었습니다.
+자세한 내용은 [번역 QA 툴 개발](/pages/153796eb-35b1-489d-baac-28b6c3781b6a/)에 적었습니다.
 
 -   QA 기능 기획
     -   QA 작업을 카테고리화

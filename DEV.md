@@ -27,10 +27,79 @@ bundle exec jekyll serve
 ├── README.md           # 방문자용 소개
 ├── DEV.md              # 이 파일
 ├── content/
-│   ├── essays/         # 에세이 → URL: /essays/:name
-│   └── projects/       # 프로젝트 → URL: /projects/:name
+│   ├── essays/         # 에세이 원본
+│   └── projects/       # 프로젝트 원본
+├── resume/             # 이력서 페이지
+├── apps/               # 스탠드얼론 웹 앱과 정적 asset
+├── code/               # 코드 landing page 원본과 비공개 소스 코드
 └── _site/              # 빌드 결과물 (gitignored)
 ```
+
+## 페이지 링크 스펙
+
+`content/`, `resume/`, `apps/`, `code/` 아래에서 공개하는 HTML/Markdown 페이지는
+파일 경로와 무관한 UUID 기반 identity를 사용한다.
+
+```yaml
+---
+content_id: 7d99c3e8-8c14-4aec-a347-0fe12c2bb421
+aliases:
+  - /projects/marketing-ltv
+nav_section: projects
+---
+```
+
+-   `content_id`: 소문자 UUIDv4. 페이지를 처음 만들 때 한 번 생성하고 파일을 이동하거나
+    이름을 바꾸거나 내용을 수정해도 절대 변경하지 않는다.
+-   `aliases`: 사람이 읽을 수 있는 경로와 과거 경로의 목록. 하나 이상 필요하며 모든
+    페이지에서 유일해야 한다.
+-   `nav_section`: 공통 내비게이션의 활성 항목. `home`, `projects`, `essays`, `apps`,
+    `resume` 중 페이지에 맞는 값을 사용한다.
+
+위 예시의 본문은 아래 canonical URL에 생성된다.
+
+```text
+/pages/7d99c3e8-8c14-4aec-a347-0fe12c2bb421/
+```
+
+`/projects/marketing-ltv` 같은 alias에는 canonical URL로 보내는 redirect 문서가
+생성된다. `/pages/` namespace는 canonical 페이지 전용이므로 alias로 사용할 수 없다.
+사이트 내부 링크와 내비게이션은 redirect를 거치지 않도록 항상 canonical UUID URL을
+사용한다.
+
+### 새 페이지 추가
+
+UUID는 다음처럼 생성한다.
+
+```bash
+ruby -r securerandom -e 'puts SecureRandom.uuid'
+```
+
+1.  페이지 front matter에 새 `content_id`와 하나 이상의 `aliases`를 추가한다.
+2.  다른 페이지에서 연결할 때 `/pages/<content_id>/`를 사용한다.
+3.  `bundle exec jekyll build`로 identity와 route 검사를 실행한다.
+
+빌드는 UUID 형식 오류, 누락된 identity/alias, UUID 또는 alias 중복, 예약된
+`/pages/` alias를 발견하면 실패한다.
+
+### 페이지 이동과 alias 변경
+
+-   원본 파일을 이동하거나 이름을 바꿀 때 front matter를 그대로 옮긴다.
+-   읽기 쉬운 경로를 바꿀 때 새 경로를 `aliases`에 추가하고 기존 경로도 유지한다.
+    기존 경로를 의도적으로 폐기할 때만 목록에서 제거한다.
+-   페이지를 삭제할 때 다른 문서의 UUID 링크와 alias 사용 여부를 먼저 확인한다.
+    다른 페이지에 identity를 재사용하지 않는다.
+
+### Apps와 code
+
+스탠드얼론 app HTML도 front matter가 필요하다. 본문이 UUID 경로에서 렌더링되므로
+CSS, JavaScript, WASM 같은 asset은 `/apps/<app>/...` 형태의 절대 경로로 참조한다.
+app HTML에는 `{{ site.url }}{{ page.url }}`을 사용하는 canonical link를 둔다.
+
+`apps/**/README.md`는 저장소 문서이므로 사이트에서 제외된다. `code/`의 Python,
+notebook, lockfile 등도 배포하지 않는다. `code/`에서 공개할 landing page가
+필요하면 front matter가 있는 HTML 또는 Markdown 페이지로 만들고 같은 identity
+규격을 적용한다.
 
 ## 빌드
 

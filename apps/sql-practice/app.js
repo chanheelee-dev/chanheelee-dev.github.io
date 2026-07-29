@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const SQL_WASM_URL = 'vendor/sql-wasm.wasm';
+  const SQL_WASM_URL = '/apps/sql-practice/vendor/sql-wasm.wasm';
 
   const els = {
     status: document.getElementById('status'),

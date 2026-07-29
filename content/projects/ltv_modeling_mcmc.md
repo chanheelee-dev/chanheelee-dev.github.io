@@ -1,3 +1,10 @@
+---
+content_id: e1cfd472-5197-4fd6-a391-be1e5604647c
+aliases:
+  - /projects/ltv_modeling_mcmc
+nav_section: projects
+---
+
 # LTV 확률 모델과 MCMC 시뮬레이션 설명
 
 ## 개요

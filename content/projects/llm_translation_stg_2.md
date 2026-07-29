@@ -1,3 +1,10 @@
+---
+content_id: 153796eb-35b1-489d-baac-28b6c3781b6a
+aliases:
+  - /projects/llm_translation_stg_2
+nav_section: projects
+---
+
 # 인게임 번역 검수를 위한 QA 툴 개발
 
 진행 기간: Nov 2024 ~ Dec 2024

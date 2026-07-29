@@ -10,18 +10,6 @@ defaults:
     values:
       layout: default
   - scope:
-      path: "content/essays"
-    values:
-      permalink: /essays/:basename
-  - scope:
-      path: "content/projects"
-    values:
-      permalink: /projects/:basename
-  - scope:
-      path: "content/index.md"
-    values:
-      permalink: /
-  - scope:
       path: "apps"
     values:
       layout: null
@@ -38,9 +26,10 @@ kramdown:
 exclude:
   - README.md
   - DEV.md
+  - apps/README.md
+  - apps/sql-practice/README.md
   - netlify.toml
   - docs/
   - .worktrees/
   - Gemfile
   - Gemfile.lock
-  - code/

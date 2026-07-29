@@ -1,3 +1,10 @@
+---
+content_id: ca96ff28-759a-4155-8ec7-37966265762c
+aliases:
+  - /projects/cookiewiki
+nav_section: projects
+---
+
 # 게임 세계관 위키 LLM 챗봇 프로젝트
 
 진행 기간: 2024.09 ~ (진행 중)

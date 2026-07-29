@@ -1,3 +1,10 @@
+---
+content_id: be575066-848f-4369-b1e6-745ca29ab981
+aliases:
+  - /essays/memoir_devsisters
+nav_section: essays
+---
+
 # 회고록 - 데브시스터즈를 떠나며
 
 얼마 전, 5년 가까이 다니던 데브시스터즈를 떠났습니다.

@@ -1,3 +1,9 @@
+---
+content_id: 880e196c-9313-4b93-9931-4a6b9271e696
+aliases:
+  - /apps/sql-practice/
+nav_section: apps
+---
 <!doctype html>
 <html lang="ko">
 <head>
@@ -5,7 +11,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SQL Practice — 브라우저에서 SQLite 연습</title>
   <meta name="description" content="CSV를 업로드해 브라우저 내 SQLite(WASM)에 테이블로 올리고 SQL 쿼리를 실행합니다. 데이터는 서버로 전송되지 않습니다.">
-  <link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="stylesheet" href="/apps/sql-practice/style.css">
 </head>
 <body>
   <header class="app-header">
@@ -14,7 +21,7 @@
       CSV를 업로드해 브라우저 안 SQLite에 테이블로 만들고 SQL을 실행합니다.
       <strong>데이터는 서버로 전송되지 않으며</strong> 페이지를 새로고침하면 사라집니다.
     </p>
-    <p class="home-link"><a href="/apps/">← 앱 목록</a></p>
+    <p class="home-link"><a href="/pages/b037d34e-1822-4930-863b-d12549033704/">← 앱 목록</a></p>
   </header>
 
   <main>
@@ -66,8 +73,8 @@
     </p>
   </footer>
 
-  <script src="vendor/papaparse.min.js"></script>
-  <script src="vendor/sql-wasm.js"></script>
-  <script src="app.js"></script>
+  <script src="/apps/sql-practice/vendor/papaparse.min.js"></script>
+  <script src="/apps/sql-practice/vendor/sql-wasm.js"></script>
+  <script src="/apps/sql-practice/app.js"></script>
 </body>
 </html>

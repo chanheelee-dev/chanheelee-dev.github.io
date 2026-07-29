@@ -1,3 +1,10 @@
+---
+content_id: ef755382-f4ed-476d-bea7-f7b3159d0138
+aliases:
+  - /
+nav_section: home
+---
+
 # Chanhee Lee
 
 ## 🤓 About me
@@ -22,7 +29,7 @@ Data Scientist / AI Engineer `이찬희`입니다.
 
 여러 프로젝트에 걸쳐 서비스 기획, 분석, 모델링, 모델 관리/배포, 서비스 개발(슬랙봇, 대시보드) 등 다양한 역할을 맡아왔습니다. 팀적으로도 새로운 분야를 개척하면서 프로토타입을 만드는 역할을 많이 맡아왔습니다. 특히 LLM의 등장 이후에는 LLM 기반 PoC를 주로 진행했습니다.
 
-데브시스터즈에서의 경험에 대해서는 [회고록 - 데브시스터즈를 떠나며](./essays/memoir_devsisters.md) 에 정리했습니다.
+데브시스터즈에서의 경험에 대해서는 [회고록 - 데브시스터즈를 떠나며](/pages/be575066-848f-4369-b1e6-745ca29ab981/) 에 정리했습니다.
 
 ### Samsung Display (2019-01 ~ 2021-01)
 
@@ -37,11 +44,11 @@ CAE(Computer Aided Engineering) 엔지니어로서 커리어를 시작했습니�
 
 ## 🎯 Projects
 
--   [마케팅 LTV 예측 프로젝트](./projects/ltv.md)
--   [LLM 기반 인게임 번역 프로젝트](./projects/llm_translation.md)
--   [게임 세계관 위키 LLM 프로젝트](./projects/cookiewiki.md)
+-   [마케팅 LTV 예측 프로젝트](/pages/264386d5-02d0-4988-a440-55e7a114520b/)
+-   [LLM 기반 인게임 번역 프로젝트](/pages/a912af39-1196-4beb-8009-76b30cf1e980/)
+-   [게임 세계관 위키 LLM 프로젝트](/pages/ca96ff28-759a-4155-8ec7-37966265762c/)
 
-[전체 프로젝트 보기 →](/projects/)
+[전체 프로젝트 보기 →](/pages/1af9cae8-7ae9-4e3a-a973-aec211f2eeb1/)
 
 ## 📝 Writing
 
@@ -52,4 +59,4 @@ Medium에 조금 더 널리 공개하기 위한 글들을 작성하고 있습니
 -   [데이터 과학자는 무슨 일을 하는가 (2024-06-03)](https://medium.com/@nonmoon/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B3%BC%ED%95%99%EC%9E%90%EB%8A%94-%EB%AC%B4%EC%8A%A8-%EC%9D%BC%EC%9D%84-%ED%95%98%EB%8A%94%EA%B0%80-4af977171923)
 -   [ML 엔지니어가 하는 일 (2024-05-28)](https://medium.com/@nonmoon/ml-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EA%B0%80-%ED%95%98%EB%8A%94-%EC%9D%BC-b7b1c8974595)
 
-[블로그 에세이 보기 →](/essays/)
+[블로그 에세이 보기 →](/pages/f5ac386a-c117-4631-a6dd-422a3bbf7943/)

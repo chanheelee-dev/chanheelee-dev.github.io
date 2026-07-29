@@ -1,3 +1,10 @@
+---
+content_id: 639268dd-44d1-42d8-9e39-7df8c9ca465c
+aliases:
+  - /projects/llm_translation_stg_1
+nav_section: projects
+---
+
 # LLM 번역 툴 MVP 개발
 
 진행 기간: May 2023 ~ Nov 2023
