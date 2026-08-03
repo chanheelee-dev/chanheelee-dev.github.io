@@ -27,8 +27,8 @@ bundle exec jekyll serve
 ├── README.md           # 방문자용 소개
 ├── DEV.md              # 이 파일
 ├── content/
-│   ├── essays/         # 에세이 원본
-│   └── projects/       # 프로젝트 원본
+│   ├── essays/         # 에세이 landing page와 주제별 디렉토리
+│   └── projects/       # 프로젝트 landing page와 프로젝트별 디렉토리
 ├── resume/             # 이력서 페이지
 ├── apps/               # 스탠드얼론 웹 앱과 정적 asset
 ├── code/               # 코드 landing page 원본과 비공개 소스 코드
@@ -66,6 +66,33 @@ nav_section: projects
 생성된다. `/pages/` namespace는 canonical 페이지 전용이므로 alias로 사용할 수 없다.
 사이트 내부 링크와 내비게이션은 redirect를 거치지 않도록 항상 canonical UUID URL을
 사용한다.
+
+### Content 디렉토리 구성
+
+`content/` 아래의 글은 주제별 디렉토리로 묶는다. 주 문서는 `index.md`로 두고,
+관련된 세부 문서와 이미지 같은 asset은 같은 디렉토리에 둔다. 섹션 landing page인
+`content/index.md`, `content/essays/index.md`, `content/projects/index.md`는 현재 위치를
+유지한다.
+
+```text
+content/
+├── index.md
+├── essays/
+│   ├── index.md
+│   └── <essay>/
+│       ├── index.md
+│       └── <asset>
+└── projects/
+    ├── index.md
+    └── <project>/
+        ├── index.md
+        ├── <supporting-document>.md
+        └── <asset>
+```
+
+문서 위치와 이름은 공개 URL을 결정하지 않는다. 파일을 이동할 때 기존
+`content_id`, `aliases`, `nav_section`을 그대로 유지하고, 같은 디렉토리의 asset은
+상대 경로로 참조한다.
 
 ### 새 페이지 추가
 
