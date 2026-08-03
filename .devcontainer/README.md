@@ -1,7 +1,12 @@
-# Codex CLI in Codespaces
+# Development container
 
-The dev container installs Codex CLI automatically if it is missing. It also
-links `~/.codex/auth.json` to
+The development-container image includes ripgrep (`rg`) and Codex CLI. Rebuild
+the container after changing or first checking out this configuration.
+
+## Codex CLI in Codespaces
+
+The image installs Codex CLI as the `codespace` user during the container build.
+The post-create setup links `~/.codex/auth.json` to
 `/workspaces/.codex-auth/auth.json`. The `/workspaces` mount survives container
 rebuilds, while the credential stays outside the repository.
 
