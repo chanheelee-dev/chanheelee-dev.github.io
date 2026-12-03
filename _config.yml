@@ -30,6 +30,7 @@ exclude:
   - apps/sql-practice/README.md
   - netlify.toml
   - docs/
+  - writing/
   - .worktrees/
   - Gemfile
   - Gemfile.lock
